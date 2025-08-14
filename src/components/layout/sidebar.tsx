@@ -31,7 +31,7 @@ export default function AppSidebar() {
       <SidebarHeader>
         <Link href="/" className="flex items-center gap-2">
           <Dumbbell className="h-8 w-8 text-primary" />
-          <h1 className="text-2xl font-bold font-headline text-foreground">Jejak Juara</h1>
+          <h1 className="text-xl font-bold font-headline text-foreground">Kejohanan Sukan Tahunan SRK Sacred Heart Kota Kinabalu</h1>
         </Link>
       </SidebarHeader>
       <SidebarContent>
