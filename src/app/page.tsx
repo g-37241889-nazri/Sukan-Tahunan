@@ -8,7 +8,7 @@ export default function Home() {
     <div className="space-y-8 animate-in fade-in-50">
       <div className="text-center">
         <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl font-headline">
-          Selamat Datang ke Jejak Juara
+          Selamat Datang Ke Kejohanan Sukan Tahunan SRK Sacred Heart Kota Kinabalu
         </h1>
         <p className="mt-4 text-lg text-muted-foreground">
           Platform Pengurusan Acara Sukan Sekolah Anda
