@@ -6,14 +6,13 @@ import { getDatabase } from "firebase/database";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  projectId: "jejak-juara",
-  appId: "1:601013425884:web:e8e634a69c099326ca4619",
-  storageBucket: "jejak-juara.firebasestorage.app",
-  apiKey: "AIzaSyDelwmAkg9AJ3O5aHpHU2IrMsCLBqEoMTo",
-  authDomain: "jejak-juara.firebaseapp.com",
-  measurementId: "",
-  messagingSenderId: "601013425884",
-  databaseURL: "https://jejak-juara-default-rtdb.asia-southeast1.firebasedatabase.app",
+  apiKey: "AIzaSyCu2CFE_VcBOH4eBkzxY3YKXJV2WarRXAw",
+  authDomain: "kejohanan-sukan-tahunan.firebaseapp.com",
+  projectId: "kejohanan-sukan-tahunan",
+  storageBucket: "kejohanan-sukan-tahunan.firebasestorage.app",
+  messagingSenderId: "283273481712",
+  appId: "1:283273481712:web:7b39f46bf4abfb18f12135",
+  databaseURL: "https://kejohanan-sukan-tahunan-default-rtdb.asia-southeast1.firebasedatabase.app",
 };
 
 // Initialize Firebase
